@@ -1,0 +1,12 @@
+__pycache__/
+
+# Job files and results stay local
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.prj
+*.png
+*.zip
+job.json
+review*/
